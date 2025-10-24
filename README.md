@@ -6,11 +6,15 @@
   - Sau khi hoàn thành, chấm bài tại lớp.
   - **Tắt tất cả các extension AI** (như Tabnine, GitHub Copilot, Codeium, v.v.) trong quá trình làm bài.
   - Được phép sử dụng các tài liệu tham khảo giao diện như **TailwindCSS**, **Bootstrap**, **Material-UI**, **Boxicons**, hoặc **FontAwesome**.
-- **Công cụ backend**: Sử dụng `json-server` để mock API (cài đặt: `npm install -g json-server`).
+- **Công cụ backend**: Sử dụng `json-server` để mock API.
+
+---
 
 ## Yêu cầu
 
 Xây dựng ứng dụng **Project Management System (PMS)** sử dụng **ReactJS** và **json-server**, với các tính năng sau:
+
+---
 
 ## 1. Giao diện và Routing (1 điểm)
 
@@ -20,6 +24,8 @@ Xây dựng ứng dụng **Project Management System (PMS)** sử dụng **React
   - **Trang chi tiết dự án**: `/projects/:id` Hiển thị thông tin dự án và danh sách các nhiệm vụ (tasks) thuộc dự án.
 - Xử lý **route không tồn tại (404)** với giao diện lỗi thân thiện, có nút quay lại trang chủ.
 - Có header và navigation bar với các liên kết đến trang danh sách dự án và trang chi tiết dự án.
+
+---
 
 ## 2. Quản lý Dự án (Projects) (2 điểm)
 
@@ -38,6 +44,8 @@ const statusOptions = [
 ];
 ```
 
+---
+
 ## 3. Quản lý Nhiệm vụ (Tasks) (2 điểm)
 
 - Url: `/projects/:projectId/tasks`
@@ -47,6 +55,8 @@ const statusOptions = [
 - **DELETE**: Xóa nhiệm vụ (thêm xác nhận trước khi xóa).
 - **Validation**: Đảm bảo các trường là bắt buộc, ngày hết hạn khi giao task cần ở thì tương lai.
 
+---
+
 ## 4. Các tính năng nâng cao (2 điểm)
 
 - **Lọc và sắp xếp**:
@@ -54,6 +64,8 @@ const statusOptions = [
   - Sắp xếp dự án theo tên (A-Z, Z-A), ngày bắt đầu (mới nhất, cũ nhất), hoặc tiến độ (thấp đến cao, cao đến thấp) (0.5 điểm).
   - Sắp xếp nhiệm vụ theo trạng thái hoặc ngày hết hạn (0.5 điểm).
 - **Thống kê**: Hiển thị bảng thống kê số lượng nhiệm vụ theo trạng thái (chưa bắt đầu, đang thực hiện, hoàn thành) trong một dự án (0.5 điểm).
+
+---
 
 ## 5. Authentication & Authorization (3 điểm)
 
@@ -69,6 +81,8 @@ const statusOptions = [
   - Chỉ cho phép người dùng đã đăng nhập truy cập vào các trang xem dự án và nhiệm vụ.
   - Hiển thị thông báo lỗi nếu người dùng chưa đăng nhập khi cố gắng truy cập.
   - Chỉ admin mới có quyền thêm, sửa, xóa dự án và nhiệm vụ, thành viên trong nhóm chỉ có thể xem.
+
+---
 
 ## Quy ước tính điểm
 
